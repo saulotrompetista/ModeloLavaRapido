@@ -1,0 +1,45 @@
+:root{--bg:#0a0a0a;--card:#171717;--lar:#f26a1b;--tx:#fff;--mut:#bbb;color-scheme:dark;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{background:var(--bg);color:var(--tx);font:17px/1.6 Barlow,Arial,sans-serif}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:#000;border-bottom:3px solid var(--lar);display:flex;justify-content:space-between;align-items:center;padding:12px 5%}
+h1,h2,.logo{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;line-height:1.1}
+.logo{font-size:1.4rem;color:var(--tx)}
+nav{display:flex;gap:6px}
+nav button{background:none;border:0;color:var(--tx);font:700 1rem Barlow,Arial;padding:8px 14px;border-radius:6px;cursor:pointer}
+nav button:hover,nav button.on{background:var(--lar)}
+#burger{display:none;background:var(--lar);border:0;color:#fff;border-radius:6px;padding:6px 14px;font-size:1.3rem}
+section{padding:64px 5%;max-width:1150px;margin:auto}
+h1{font-size:clamp(3rem,9vw,6rem)}h2{font-size:2.4rem;margin-bottom:20px}
+.script{font:clamp(1.6rem,4vw,2.4rem) 'Kaushan Script',cursive;color:var(--lar)}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center}
+img{max-width:100%;display:block;border-radius:10px}
+.btn{display:inline-block;background:var(--lar);color:#fff;border:0;border-radius:6px;padding:12px 26px;font:700 1.05rem Barlow,Arial;cursor:pointer;margin-top:18px}
+.faixa{background:var(--lar);text-align:center;padding:14px;font:1.4rem Anton,Impact;text-transform:uppercase}
+form{display:grid;grid-template-columns:1fr 1fr;gap:14px;background:var(--card);padding:24px;border-radius:10px;border-top:4px solid var(--lar)}
+label{display:grid;gap:4px;font-weight:600}
+input,select{font:inherit;padding:10px;border-radius:6px;border:1px solid #444;background:#000;color:#fff;width:100%}
+form .btn,#ok{grid-column:1/-1}
+.fotos{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;max-width:800px}
+.fotos img{cursor:zoom-in}
+dialog{margin:auto;border:0;background:none;padding:0;max-width:95vw}dialog img{max-height:88vh}dialog::backdrop{background:#000d}
+footer{text-align:center;padding:28px;background:#000;border-top:3px solid var(--lar);color:var(--mut)}
+footer a{color:var(--lar);font-weight:700;cursor:pointer}
+nav{flex-wrap:wrap;justify-content:flex-end}
+fieldset{grid-column:1/-1;border:1px solid #444;border-radius:6px;padding:10px;display:flex;flex-wrap:wrap;gap:18px}
+fieldset label{display:flex;align-items:center;gap:6px}fieldset input{width:auto;accent-color:var(--lar)}
+form .largo{grid-column:1/-1}
+header{justify-content:center}#burger{margin-left:auto}
+#lista{margin-top:20px;display:grid;gap:12px}.av{background:var(--card);border-left:4px solid var(--lar);border-radius:8px;padding:12px 16px;overflow-wrap:anywhere}.av b{color:var(--lar)}
+.dev{font-weight:700;font-size:1.15rem;background:linear-gradient(90deg,#f26a1b,#ffd54a,#f26a1b);-webkit-background-clip:text;background-clip:text;color:transparent}
+:focus-visible{outline:3px solid #fff;outline-offset:2px}
+@media(max-width:760px){.hero,form{grid-template-columns:1fr}#burger{display:block}nav{display:none;position:absolute;top:100%;left:0;right:0;background:#000;flex-direction:column;padding:10px 5%;border-bottom:3px solid var(--lar)}nav.open{display:flex}}
+#banner{max-width:1150px;margin:auto}#banner button{display:block;width:100%;padding:0;border:0;background:none;cursor:pointer}#banner img{width:100%;border-radius:0}#inicio{text-align:center}#inicio h1{font-size:clamp(2.4rem,6vw,4rem)}
+
+
+#pk{background:#171717;color:#fff;border-top:4px solid var(--lar);border-radius:12px;padding:16px;width:min(320px,94vw)}
+#pk .top{display:flex;justify-content:space-between;align-items:center;font-weight:700;margin-bottom:10px}
+#pk .g{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center}
+#pk button{background:#000;color:#fff;border:0;border-radius:6px;padding:7px 0;min-width:34px;font:600 .95rem Barlow,Arial;cursor:pointer}
+#pk button:hover:enabled{background:var(--lar)}#pk button:disabled{opacity:.3;cursor:default}
+#pk .rel{position:relative;width:260px;height:260px;margin:auto;border-radius:50%;background:#000;border:3px solid var(--lar)}
+#pk .rel button{position:absolute;width:40px;height:40px;padding:0;border-radius:50%;background:#222;transform:translate(-50%,-50%)}
